@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Analyzer</string>
+    <string name="tab_wifi_scan">WiFi 扫描</string>
+    <string name="tab_signal_chart">信号图表</string>
+    <string name="tab_diagnostics">网络诊断</string>
+    <string name="scan_refresh">刷新扫描</string>
+    <string name="scanning">正在扫描…</string>
+    <string name="connected_wifi">已连接</string>
+    <string name="no_wifi_connected">未连接 WiFi</string>
+    <string name="signal_strength">信号强度</string>
+    <string name="frequency">频率</string>
+    <string name="security">加密方式</string>
+    <string name="bssid">BSSID</string>
+    <string name="ping_test">Ping 测试</string>
+    <string name="dns_lookup">DNS 解析</string>
+    <string name="public_ip">公网 IP</string>
+    <string name="start_ping">开始 Ping</string>
+    <string name="start_dns">开始解析</string>
+    <string name="refresh_ip">刷新 IP</string>
+    <string name="enter_hostname">输入域名或 IP</string>
+    <string name="location_permission_required">需要位置权限才能扫描 WiFi</string>
+    <string name="open_settings">打开设置</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="average">平均</string>
+    <string name="minimum">最小</string>
+    <string name="maximum">最大</string>
+    <string name="current">当前</string>
+    <string name="channel">信道</string>
+</resources>
